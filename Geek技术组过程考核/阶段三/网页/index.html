@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <!-- 字符编码，防止中文乱码 -->
+    <meta charset="UTF-8" />
+    <!-- 让手机端正常缩放显示 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>我的展示页</title>
+    <!-- 引入外部 CSS 文件 -->
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <!-- main 表示页面主体区域 -->
+    <main class="card">
+      <!-- 头像先用 Emoji，省得找图片 -->
+      <div class="avatar">😎</div>
+
+      <h1>橙子</h1>
+      <p class="bio">正在努力学前端的萌新</p>
+
+      <!-- 爱好标签 -->
+      <ul class="tags">
+        <li>写代码</li>
+        <li>听音乐</li>
+        <li>打游戏</li>
+        <li>看B站</li>
+      </ul>
+
+      <!-- 交互按钮 -->
+      <button id="quote-btn">换一句座右铭</button>
+      <!-- 显示座右铭的地方，id 方便 JS 找到它 -->
+      <p id="quote">点上面的按钮试试～</p>
+      <!-- 切换暗色主题按钮 -->
+      <!-- <button id="theme-btn">🌙 切换主题</button> -->
+    </main>
+    <!-- 页脚 -->
+    <footer class="footer">
+      <p>© 2026 Geek 技术组过程考核</p>
+    </footer>
+    <!-- 引入 JS，放在 body 最后防止找不到元素 -->
+    <script src="./script.js"></script>
+  </body>
+</html>

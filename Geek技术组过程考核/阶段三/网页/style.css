@@ -1,0 +1,128 @@
+/* ===== 1. 全局变量：以后切换暗色主题很好改 ===== */
+:root {
+  --bg: #eef2f7; /* 页面背景色 */
+  --card-bg: #ffffff; /* 卡片背景色 */
+  --text: #222222; /* 主文字颜色 */
+  --accent: #5b8def; /* 按钮/强调色 */
+}
+/* ===== 暗色主题（给 body 加上 dark 类时生效） ===== */
+/*body.dark {
+  --bg: #121212;
+  --card-bg: #1e1e1e;
+  --text: #f0f0f0;
+}
+body.dark .bio,
+body.dark #quote {
+  color: #aaaaaa;
+}
+
+body.dark .tags li {
+  background: #2a2f3a;
+}
+*/
+/* ===== 2. 页面基础 ===== */
+* {
+  box-sizing: border-box; 让 padding/border 不算胖盒子，强烈推荐默认加上
+}
+
+body {
+  flex-direction: column; /* 弹性布局默认是横向的，改成纵向 */
+  margin: 0; /* 去掉浏览器默认边距 */
+  min-height: 100vh; /* 高度至少占满整个屏幕 */
+  display: flex; /* 开启弹性布局 */
+  justify-content: center; /* 垂直居中 */
+  align-items: center; /* 水平居中 */
+  background: var(--bg); /* 使用上面定义的变量 */
+  color: var(--text);
+  font-family:
+    system-ui,
+    -apple-system,
+    "Microsoft YaHei",
+    sans-serif;
+}
+/* ===== 3. 卡片主体 ===== */
+.card {
+  width: 380px;
+  max-width: 92%; /* 手机窄屏时不超出屏幕 */
+  padding: 32px 24px; /* 上下32，左右24 */
+  margin-bottom: 0px;
+  background: var(--card-bg);
+  border-radius: 20px; /* 圆角 */
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08); /* 柔和阴影 */
+  text-align: center; /* 卡片里的文字居中 */
+}
+
+/* 头像 */
+.avatar {
+  font-size: 64px; /* Emoji 也靠字体大小放大 */
+  line-height: 1;
+  margin-bottom: 12px;
+}
+
+/* 名字 */
+h1 {
+  color: #d78821;
+  margin: 0 0 8px;
+  font-size: 26px;
+}
+
+/* 简介 */
+.bio {
+  margin: 0 0 20px;
+  color: #666;
+  font-size: 15px;
+  line-height: 1.6;
+}
+/* ===== 4. 爱好标签列表 ===== */
+.tags {
+  list-style: none; /* 去掉 ul 默认的小圆点 */
+  padding: 0;
+  margin: 0 0 24px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap; /* 放不下自动换行 */
+  gap: 8px; /* 标签间距 */
+}
+.tags li {
+  padding: 6px 14px;
+  border-radius: 999px; /* 足够大的圆角 = 胶囊形状 */
+  background: #eef4ff;
+  color: var(--accent);
+  font-size: 13px;
+}
+
+/* ===== 5. 按钮 ===== */
+#quote-btn,
+#theme-btn {
+  padding: 10px 22px;
+  border: none;
+  border-radius: 999px;
+  background: var(--accent);
+  color: #fff;
+  font-size: 14px;
+  cursor: pointer; /* 鼠标放上去变成小手 */
+  transition:
+    transform 0.2s,
+    filter 0.2s; /* 动画过渡 */
+}
+
+#quote-btn:hover,
+#theme-btn:hover {
+  /* 鼠标悬停时 */
+  filter: brightness(1.08); /* 稍微变亮 */
+  transform: translateY(-2px); /* 往上浮 2px */
+}
+
+/* ===== 6. 座右铭显示区 ===== */
+#quote {
+  margin: 16px 0 0;
+  font-size: 14px;
+  color: #555;
+  min-height: 1.5em; /* 先占好一行高度，换字时不会跳 */
+}
+/* ===== 7. 页脚 ===== */
+.footer {
+  margin-top: 20px;
+  font-size: 12px;
+  color: #999;
+}
