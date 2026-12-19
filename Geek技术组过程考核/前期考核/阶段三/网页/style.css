@@ -22,7 +22,7 @@ body.dark .tags li {
 */
 /* ===== 2. 页面基础 ===== */
 * {
-  box-sizing: border-box; 让 padding/border 不算胖盒子，强烈推荐默认加上
+  box-sizing: border-box; /*让 padding/border 不算胖盒子，强烈推荐默认加上*/
 }
 
 body {
