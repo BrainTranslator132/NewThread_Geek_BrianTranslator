@@ -26,9 +26,6 @@
 ### Q3: 有学长当年光是打开 GitHub 网站就花了半天，你有过类似经历吗？ 不管有没有，说说你的判断
 > #### A3.1:有,
 > 之前注册时候连GitHub都进不去,知道是国外网站即是国内可以直连也不稳定,像steam一样,要挂加速器,但舍不得花钱,但几经搜索,蓦然回首,那人却在steam++(现Watt Toolkit)处
->
-> [GitHub无法访问？2026年6种解决方法（含DNS修改与加速工具） · Muyoo](https://muyoo.org/article/github/)
->
 > #### A3.2:vpn\网络代理\中国防火墙,又是一大堆网页,我的判断就是是上面的，下面就是探究底层原理了
 > 参考文献:
 > 1. [库库AI](https://kuku.baidu.com/app?_at_=1795101275129#/workbench/new-task?md5=3efcc99cdb9513ffaeb18d7939cef09e)
@@ -38,7 +35,7 @@
 
  > #### A4.1: Q&A编号对应,标题分级对应,进而使得编辑器进行的自动对齐,使用链接语法隐藏链接，部分冒号后是空格避免拥挤
  > #### A4.2: 自拟的规范，Q:3级标题,A:4级标题
- > 创建 Profile README 仓库，美化你的 GitHub 主页
+创建 Profile README 仓库，美化你的 GitHub 主页
 
 ### Q5:Github profile README参考
 
@@ -51,9 +48,5 @@
 > 1. [Peter-JXL/README.md at main · Peter-JXL/Peter-JXL](https://github.com/Peter-JXL/Peter-JXL/blob/main/README.md)
 >
 > 2. [returnToInnocence (Hongjun)](https://github.com/returnToInnocence)
->
 > 3. 渡学长的好难。。。
->
 > 4. 额咳咳，这个也很优秀，来看[https://github.com/BrainTranslator132](https://github.com/BrainTranslator132)
->
->    
